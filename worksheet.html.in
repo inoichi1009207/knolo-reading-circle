@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>Reading Circle · Copy planner</title>
+<style>
+*{box-sizing:border-box}
+body{max-width:70rem;margin:auto;padding:1.5rem;font:1.05rem/1.5 system-ui,sans-serif;color:#172f30;background:#fcfaf3}
+h1,h2,h3,p{margin:0 0 .75rem}h1,h2{font-family:Georgia,serif;line-height:1.1}
+h1{font-size:clamp(2.5rem,6vw,4.7rem);letter-spacing:-.035em}
+h2{font-size:1.7rem}h3{font-size:1rem}header{border-bottom:2px solid;padding-bottom:1rem;margin-bottom:1.5rem}
+small{display:block;color:#345b52;font-weight:650;letter-spacing:.08em;text-transform:uppercase}
+main{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
+section{border:1px solid #c5ccc3;border-radius:.6rem;padding:1.2rem;background:#fff;margin-bottom:1rem}
+label{display:flex;align-items:center;justify-content:space-between;gap:.4rem;padding:.25rem 0}
+input,button{font:inherit;border:1px solid #78918c;border-radius:.3rem;padding:.4rem;color:inherit;background:#fff}
+input{width:4.8rem;text-align:right}button{background:#174c48;color:white;border:0;padding:.6rem .9rem;cursor:pointer}
+button:hover{background:#24645f}:focus-visible{outline:3px solid #975312;outline-offset:2px}
+table{width:100%;border-collapse:collapse;text-align:right}th,td{padding:.3rem .2rem;border-bottom:1px solid #cad4d0}
+th:first-child{text-align:left}th{font-weight:550}ul{padding-left:1.4rem}
+aside section{border-top:5px solid #0d6b50;background:#ecf6ed}aside .warning{border-color:#924108;background:#fff0da}
+summary{cursor:pointer;text-decoration:underline;text-underline-offset:.2em}
+footer{font-size:.95rem;margin-top:1rem;max-width:65ch}
+@media(max-width:48rem){main{display:block}body{padding:.7rem}section{padding:.8rem}}
+@media print{body{font-size:11pt;padding:0}button{display:none}section{break-inside:avoid}}
+</style>
+<header>
+<small>Local worksheet &nbsp; / &nbsp; One title · one edition</small>
+<h1>Reading Circle</h1>
+<p>Can everyone get a copy they can use? Change the counts to compare both sessions.</p>
+<button id="reset">Restore example</button> <button id="clear">Start empty</button>
+</header>
+<main>
+<div>
+<section><h2>Readers</h2>
+<p>Count each reader once. Select every format they accept in a single row. Use up to 100 readers.</p>
+<div id="requests"></div></section>
+<section><h2>Ready copies</h2>
+<p>Exclude holds and unconfirmed returns. Count audio seats only if available for the full session, with rights and playback access.</p>
+<table>
+<thead><tr><th>Format</th><th>Loan</th><th>Room only</th></tr></thead>
+<tbody id="stock"></tbody>
+</table>
+</section>
+</div>
+<aside id="answers" aria-live="polite" aria-atomic="true"></aside>
+</main>
+<footer>Works offline. Counts stay in this page. Confirm availability before making commitments. This worksheet computes plans from the three source cards. Run the separate Knolo proof to verify retrieval.</footer>
+<script type="module">
+/* INSERT MODULE */
+</script>
+</html>
